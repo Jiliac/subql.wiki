@@ -15,4 +15,5 @@ Whenever you want to merge in changes from the main branch:
 1. Switch back to the fork branch: `git checkout algorand-extension` (or just `git checkout -` if you were previously on `algorand-extension` branch)
 1. Merge in changes: `git merge main`
 
-
+# Lessons Learned
+1. If on windows, make sure to work inside a WSL 2 linux distro. 
